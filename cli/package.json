@@ -1,0 +1,53 @@
+{
+  "name": "burn-cli",
+  "version": "1.0.0",
+  "description": "CLI client for burnyourex.games platform",
+  "main": "burn-cli.js",
+  "type": "module",
+  "bin": {
+    "burn-cli": "./burn-cli.js",
+    "burn": "./burn-cli.js"
+  },
+  "scripts": {
+    "start": "node burn-cli.js",
+    "install-global": "npm install -g .",
+    "test": "node burn-cli.js test --all",
+    "test:unit": "node burn-cli.js test --unit",
+    "test:integration": "node burn-cli.js test --integration",
+    "test:e2e": "node burn-cli.js test --e2e",
+    "test:stress": "node burn-cli.js test --stress"
+  },
+  "keywords": [
+    "cli",
+    "burn",
+    "dating",
+    "platform",
+    "undateable",
+    "testing"
+  ],
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.8",
+    "ora": "^7.0.1",
+    "cli-table3": "^0.6.3",
+    "figlet": "^1.6.0",
+    "axios": "^1.5.0",
+    "jwt-decode": "^3.1.2",
+    "date-fns": "^2.30.0",
+    "dotenv": "^16.3.1",
+    "yargs": "^17.7.2",
+    "blessed": "^0.1.81",
+    "cli-progress": "^3.12.0",
+    "node-notifier": "^10.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.5.0",
+    "eslint": "^8.47.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "author": "burnyourex.games",
+  "license": "MIT"
+}
